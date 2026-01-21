@@ -48,3 +48,32 @@ The bot is built with simplicity in mind and avoids unnecessary or bloated featu
 /request
 
 Provides a link or guide for submitting a custom Minecraft pack request.
+
+/help
+
+Displays a list of available commands and what they do.
+
+⸻
+
+/about
+
+Shows information about Beamy Bot, its purpose, and creator.
+
+⸻
+
+(More commands can be added in future updates.)
+
+⸻
+
+🧩 How the Request System Works
+	1.	A user runs /request
+	2.	The bot responds with:
+	•	A short explanation
+	•	A link to a Google Form or document
+	3.	The user fills out the form
+	4.	Requests are reviewed manually
+
+This keeps the system:
+	•	Simple
+	•	Secure
+	•	Easy to scale
